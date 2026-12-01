@@ -83,11 +83,43 @@ When the design changes in Figma, you regenerate, and **both apps pick up the ne
 
 ## Screenshots
 
-<!-- Drag screenshots here, for example:
-     1. SwiftAppBuilder wizard
-     2. iOS app next to the Figma design
-     3. Android app next to the Figma design
-     4. Design B: both apps regenerated -->
+  **The tool: choose platforms and architecture**
+
+
+<img width="2880" height="1100" alt="1_swiftappbuilder_wizard" src="https://github.com/user-attachments/assets/65c7d8ce-3db5-4d92-a04e-38c1930a6710" />
+
+
+
+
+  **Design A: Figma design (left) and generated iOS app (right)**
+
+
+<img width="2880" height="1564" alt="2_ios_app_vs_figma_design_A" src="https://github.com/user-attachments/assets/cfbe0b8d-908b-44ba-9e87-637700b55e3a" />
+
+
+
+
+  **Design A: generated Android app**
+
+
+<img width="2112" height="1468" alt="3_android_app_design_A" src="https://github.com/user-attachments/assets/9a9b3563-8aa7-4baf-93ca-e8fe81377b09" />
+
+
+
+
+  **Design B: designer updates Figma, iOS app regenerated**
+
+
+<img width="2880" height="1564" alt="4_ios_app_vs_figma_design_B" src="https://github.com/user-attachments/assets/0343ec93-be89-4013-9dc6-e8dc200621b3" />
+
+
+
+
+  **Design B: Android app regenerated**
+
+  
+<img width="2112" height="1468" alt="5_android_app_design_B" src="https://github.com/user-attachments/assets/4343e1d2-30eb-4109-a08b-a752a63f14b6" />
+
 
 ---
 
