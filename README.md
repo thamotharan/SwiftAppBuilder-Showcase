@@ -67,6 +67,14 @@ When the design changes in Figma, you regenerate, and **both apps pick up the ne
 - Room database stubs, push notifications, biometric auth, analytics hooks
 - Theme (colors, typography, dimensions) generated from the Figma design
 
+
+---
+
+## Documentation
+
+- [Capabilities reference](SwiftAppBuilder_Capabilities.md): UI elements, API support, architecture and optional features for iOS and Android
+- Input templates and design guidelines are available on request.
+
 ---
 
 ## Tech stack
