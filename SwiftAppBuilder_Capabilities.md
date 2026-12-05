@@ -28,7 +28,7 @@ Compiled from the tool's source code on 2 December 2026.
 | Environments / secrets (optional) | `environments.yaml`, secrets folder | ⚙️ | ⚙️ |
 | User stories (optional) | `user_story.txt` / `.md`: features are detected from the text | ⚙️ | ⚙️ |
 
-Templates for the inputs: `AppBuilder/Templates/` (README, design guidelines, domain/app.dsl/api templates).
+Templates for the inputs (README, design guidelines, domain / app.dsl / API templates) are available on request.
 
 ---
 
@@ -70,7 +70,7 @@ Templates for the inputs: `AppBuilder/Templates/` (README, design guidelines, do
 | Card | Frame with background fill and corner radius | ✅ | ✅ `Card` |
 | Repeated cards → live list | 3+ cards with the same structure, also in grids or rows | ✅ `ForEach` from API | ✅ `LazyColumn` from API |
 | Divider | Line or rectangle ≤ 2 pt high | ✅ `Divider` | ✅ `HorizontalDivider` |
-| Checkbox | Small box + text | ⚙️ `Toggle` (checkbox style) | ⚙️ via `fields` (3d) |
+| Checkbox | Small box + text | ⚙️ `Toggle` (checkbox style) | ⚙️ via `fields` (3c) |
 | Slider | Track + thumb shapes | ⚙️ `Slider` | — |
 | Segmented control | 2–4 equal-width texts on a background | ⚙️ `Picker(.segmented)` | ⚙️ category chips on lists (`FilterChip`) |
 | Progress bar | Two stacked rectangles of different width | ⚙️ `ProgressView` | — |
@@ -81,7 +81,7 @@ Templates for the inputs: `AppBuilder/Templates/` (README, design guidelines, do
 | Avatar | Circle image | ⚙️ | ⚙️ |
 | Carousel / pager | 2+ screen-sized children | ⚙️ `TabView(.page)` | ⚙️ onboarding pager only |
 | Search bar | Search field shape/icon | ⚙️ `.searchable` | ⚙️ `SearchBar` |
-| Date field | Field with a calendar icon | ⚙️ `DatePicker` | ⚙️ via `fields` (3d) |
+| Date field | Field with a calendar icon | ⚙️ `DatePicker` | ⚙️ via `fields` (3c) |
 | Stack layout | Figma Auto Layout direction | ✅ `VStack` / `HStack` | ✅ `Column` / `Row` |
 
 ### 3b. Recognised from the layer name
@@ -90,7 +90,7 @@ Name the Figma layer as shown to get these elements (iOS):
 
 | Layer name contains | iOS element | Android |
 |---|---|---|
-| `toggle`, `switch` | `Toggle` | ⚙️ via `fields` (3d) |
+| `toggle`, `switch` | `Toggle` | ⚙️ via `fields` (3c) |
 | `stepper`, `quantity control` | `Stepper` | — |
 | `picker`, `dropdown` | `Picker` / `Menu` | — |
 | `menu` | `Menu` | — |
@@ -113,7 +113,7 @@ Name the Figma layer as shown to get these elements (iOS):
 | `paste button` | `PasteButton` | — |
 | `ar view`, `spritekit` | AR / SpriteKit view | ⚙️ (feature `ar`) |
 
-### 3d. Form fields declared in `app.dsl.yaml`
+### 3c. Form fields declared in `app.dsl.yaml`
 
 A `form` screen can also list its inputs explicitly, which is the reliable route on Android:
 
@@ -135,7 +135,7 @@ A `form` screen can also list its inputs explicitly, which is the reliable route
 | Yes/no | ⚙️ `Toggle` | ⚙️ `Switch` / `Checkbox` |
 | Slider, stepper, picker, text area | ⚙️ | — |
 
-### 3c. Always generated (not drawn in Figma)
+### 3d. Always generated (not drawn in Figma)
 
 | Element | iOS | Android |
 |---|---|---|
@@ -241,10 +241,10 @@ Unknown keys are ignored. Key names are case-sensitive.
 
 ## 7. Known limits (current version)
 
-- **Layout fidelity depends on the design's structure.** Designs built mainly with Auto Layout and components may differ in spacing and alignment. Full Auto Layout support is the next phase. See `Templates/DESIGN_GUIDELINES.md`.
+- **Layout fidelity depends on the design's structure.** Designs built with Auto Layout match most closely; hand-placed designs may differ in spacing and alignment. Better support for hand-placed designs is in progress. Design guidelines are available on request.
 - **iOS has more features than Android.** Many optional features (section 6) are iOS-only today.
 - **UI elements recognised by layer name** (section 3b) need that name in Figma.
-- **Android recognises fewer elements from Figma than iOS.** It recognises text, inputs, buttons, images, cards, lists, dividers, search and tab bars; other inputs come from `fields:` (section 3d).
+- **Android recognises fewer elements from Figma than iOS.** It recognises text, inputs, buttons, images, cards, lists, dividers, search and tab bars; other inputs come from `fields:` (section 3c).
 - **The form must match the API.** A register-style design wired to a login API sends only the fields the API takes.
 - **Animations and custom transitions** aren't generated.
-- **The YAML reader is strict:** comments must be on their own line, and lists one item per line. See `Templates/README.md`.
+- **The YAML reader is strict:** comments must be on their own line, and lists one item per line.
