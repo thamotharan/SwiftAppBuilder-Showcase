@@ -241,7 +241,7 @@ Unknown keys are ignored. Key names are case-sensitive.
 
 ## 7. Known limits (current version)
 
-- **Layout fidelity depends on the design's structure.** Designs built with Auto Layout match most closely; hand-placed designs may differ in spacing and alignment. Better support for hand-placed designs is in progress. Design guidelines are available on request.
+- **Layout fidelity depends on the design's structure.** Designs built with Auto Layout match most closely; hand-placed designs may differ in spacing and alignment. Better support for hand-placed designs is in progress. Design guidelines are available on request.   
 - **iOS has more features than Android.** Many optional features (section 6) are iOS-only today.
 - **UI elements recognised by layer name** (section 3b) need that name in Figma.
 - **Android recognises fewer elements from Figma than iOS.** It recognises text, inputs, buttons, images, cards, lists, dividers, search and tab bars; other inputs come from `fields:` (section 3c).
