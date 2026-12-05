@@ -131,6 +131,13 @@ When the design changes in Figma, you regenerate, and **both apps pick up the ne
 
 ---
 
+## Credits
+
+- Demo data: [DummyJSON](https://github.com/Ovi/DummyJSON) (MIT License, © Muhammad Ovi), a free fake REST API for testing.
+  All products, prices, images and users shown are sample data; brand names belong to their owners.
+
+---
+
 ## Contact
 
 https://www.linkedin.com/in/thamotharan-natarajan-18831617/ or thamotharan.n@gmail.com
